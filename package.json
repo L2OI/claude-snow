@@ -1,0 +1,24 @@
+{
+  "name": "claude-snow",
+  "version": "1.0.0",
+  "description": "Clean, de-minified, zero-dependency standalone ES Module study & demo of Claude's WebGL2 snowfall, stipple shading, snowdrift digging, and snowman-building physics engine.",
+  "type": "module",
+  "homepage": "https://l2oi.github.io/claude-snow/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/L2OI/claude-snow.git"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [
+    "snow",
+    "snowman",
+    "physics-engine",
+    "webgl2",
+    "canvas-2d",
+    "stipple-shading",
+    "procedural-animation"
+  ],
+  "license": "MIT"
+}
