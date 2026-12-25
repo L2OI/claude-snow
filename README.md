@@ -2,7 +2,6 @@
 
 将 `claude.ai` 网页端冬日彩蛋（内部代号 `cai_meandering_orbit`）完整反解、去压缩重命名并拆分为**零第三方依赖、纯原生 ES Modules** 的独立可运行物理引擎与交互式 Playground。
 
-> **免责声明 / Note**：本项目用于前端图形学、程序化噪点点彩着色（Procedural Stipple Shading）与 2D 交互物理引擎架构研究学习。原版视觉与物理参数设计归属 Anthropic。
 
 ---
 
